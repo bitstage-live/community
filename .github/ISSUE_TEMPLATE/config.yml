@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💡 Share an idea or suggestion
+    url: https://github.com/bitstage-live/community/discussions/categories/ideas
+    about: Post it in Ideas, where everyone can chime in and upvote.
+  - name: 🙋 Get help or report a problem
+    url: https://github.com/bitstage-live/community/discussions/categories/q-a
+    about: Ask in Q&A. Bugs that need fixing get turned into issues from there.
+  - name: 🎤 Go to BitStage
+    url: https://bitstage.live
+    about: Back to the stage.

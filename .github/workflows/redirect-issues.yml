@@ -1,0 +1,44 @@
+# Issues here are opened by the maintainer, from ideas and reports that start in Discussions.
+# If anyone else opens one, point them to Discussions and close it, kindly.
+name: Redirect issues to Discussions
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  issues: write
+
+jobs:
+  redirect:
+    if: >-
+      github.event.issue.author_association != 'OWNER' &&
+      github.event.issue.author_association != 'MEMBER' &&
+      github.event.issue.author_association != 'COLLABORATOR'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const base = 'https://github.com/bitstage-live/community/discussions/categories';
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body: [
+                `Thanks for posting, @${context.payload.issue.user.login}! 🎶`,
+                '',
+                'On BitStage, ideas and reports start in Discussions so everyone can join in:',
+                `- 💡 Ideas and suggestions: [Ideas](${base}/ideas)`,
+                `- 🙋 Help and problems: [Q&A](${base}/q-a)`,
+                '',
+                'Could you post this there instead? Ones that get picked up become issues from there.',
+              ].join('\n'),
+            });
+            await github.rest.issues.update({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              state: 'closed',
+              state_reason: 'not_planned',
+            });
