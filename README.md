@@ -17,7 +17,9 @@ The ones that do are turned into issues so you can follow along.
 
 ## Supporting BitStage
 
-BitStage is free. If you'd like to help with the server costs, use the **Sponsor** button at the top of this page. Thank you! 💛
+BitStage is free. If you'd like to help with the server costs, you can chip in here. Thank you! 💛
+
+[![Sponsor BitStage](https://img.shields.io/badge/Sponsor-💛-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/JordanMarr)
 
 ## Please keep it kind
 
