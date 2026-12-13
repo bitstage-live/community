@@ -8,6 +8,7 @@ Welcome! This is the community hub for [BitStage](https://bitstage.live), a live
   - 💡 [Ideas](https://github.com/bitstage-live/community/discussions/categories/ideas): suggestions and wishes
   - 🙋 [Q&A](https://github.com/bitstage-live/community/discussions/categories/q-a): help with BitStage, OBS, Suno and more, and problem reports
   - 🎶 [Show and tell](https://github.com/bitstage-live/community/discussions/categories/show-and-tell): your songs, sets and Suno creations
+- 📚 **[Knowledge base](kb/README.md)**: step-by-step guides, starting with OBS. Know something? Help improve them!
 - 📋 **[Issues](https://github.com/bitstage-live/community/issues)**: ideas and fixes that are being worked on, picked from Discussions
 
 ## A note on ideas
